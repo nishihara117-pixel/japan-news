@@ -1,22 +1,30 @@
 {
-  "generated_at": "2026年12月28日 10:55 JST",
-  "article_count": 10,
+  "generated_at": "2026年12月29日 13:06 JST",
+  "article_count": 11,
   "articles": [
+    {
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
+      "desc": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "logo": "BBC",
+      "title_ja": "介護施設で19人を刺殺した男が死刑執行",
+      "summary_ja": "日本で2人の死刑囚に対して死刑が執行された。そのうちの1人は、日本の歴史上最も深刻な大量殺傷事件の一つで有罪判決を受けた人物である。この事件は、介護施設において19人が刺殺されるという凄惨なものであった。"
+    },
     {
       "title": "Japan's defence minister admits failures over soldier's death",
       "desc": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "logo": "BBC",
       "title_ja": "日本の防衛大臣、兵士死亡をめぐる失態を認める",
-      "summary_ja": "訓練中に若い兵士が暴行を受けて死亡したとされる事件が、日本社会に衝撃を与えている。防衛大臣はこの件に関して、組織としての対応における失態を公式に認めた。訓練中における兵士への暴力行為という深刻な問題が、日本の防衛省・自衛隊のあり方に疑問を投げかけている。"
+      "summary_ja": "訓練中に若い兵士が暴行を受けて死亡したとされる事件が、日本社会に衝撃を与えている。防衛大臣はこの件に関して組織としての対応に問題があったことを公式に認めた。この事案は日本の防衛省・自衛隊における内部管理体制のあり方に対して、改めて厳しい目が向けられるきっかけとなっている。"
     },
     {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
       "desc": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
       "link": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
       "logo": "CNN",
-      "title_ja": "日本の田舎で廃屋となった「幽霊屋敷」を購入した夫婦",
-      "summary_ja": "日本人旅行者の梶山大介氏は、長年にわたって世界中をバックパッカーとして旅した後、故郷に戻りゲストハウスを開くという長年の夢を追いかけることを決意した。彼は日本の田舎にある廃屋、いわゆる「幽霊屋敷」を購入し、その夢の実現に向けて動き出した。日本の過疎地域には空き家問題が深刻化しており、このような廃屋を再活用する取り組みが注目を集めている。"
+      "title_ja": "日本の田舎で廃墟の「幽霊屋敷」を購入した夫婦",
+      "summary_ja": "日本人旅行者の梶山大輔さんは、長年にわたり世界中をバックパッカーとして旅してきた。その後、念願であったゲストハウスを開くという夢を実現するため、故郷の日本に帰国することを決意した。彼は日本の田舎にある廃墟となった「幽霊屋敷」を購入し、その夢への第一歩を踏み出した。"
     },
     {
       "title": "Japan",
@@ -24,15 +32,15 @@
       "link": "https://www.cnn.com/specials/asia/japan?utm_source=section",
       "logo": "CNN",
       "title_ja": "日本",
-      "summary_ja": "ニュースの内容が提供されていないため、要約を作成することができません。記事の本文をご提供いただければ、日本語に翻訳・要約いたします。内容をご確認の上、再度お試しください。"
+      "summary_ja": "ニュース記事の本文が提供されていないため、要約を作成することができません。記事の内容をご提供いただければ、日本語に翻訳・要約いたします。詳細な内容をお知らせください。"
     },
     {
       "title": "This 'edible' plastic bag alternative could save Nara's sacred deer",
       "desc": "A local entrepreneur in the Japanese tourist destination of Nara has developed an alternative to plastic shopping bags, to protect the town's sacred deer.",
       "link": "https://www.cnn.com/travel/article/nara-deer-plastic-bags-scli-intl-scn/index.html",
       "logo": "CNN",
-      "title_ja": "奈良の神聖な鹿を守る「食べられる」レジ袋代替品",
-      "summary_ja": "日本の観光地・奈良で、地元の起業家がプラスチック製レジ袋に代わる新素材を開発した。この取り組みは、奈良の象徴である神聖な鹿を保護することを目的としている。鹿が誤ってプラスチック袋を食べてしまう問題に対処するため、万が一食べても安全な素材が採用されている。"
+      "title_ja": "奈良の神聖な鹿を救う「食べられる」レジ袋の代替品",
+      "summary_ja": "日本の観光地・奈良で、地元の起業家がプラスチック製レジ袋に代わる新たな素材を開発した。この取り組みは、奈良の象徴である神聖な鹿を保護することを目的としている。鹿が誤ってプラスチック袋を食べてしまう問題を解決するため、万が一食べても安全な素材が採用されている。"
     },
     {
       "title": "Wildlife is flourishing around Fukushima",
@@ -40,7 +48,7 @@
       "link": "https://www.cnn.com/2020/01/07/asia/fukushima-wildlife-intl-scli-scn/index.html",
       "logo": "CNN",
       "title_ja": "福島周辺で野生動物が繁栄",
-      "summary_ja": "日本の福島原発事故から約10年が経過した現在、研究者たちが驚くべき発見をした。放射能汚染にもかかわらず、人間が避難した地域で野生動物が旺盛に生息していることが明らかになった。人間の不在が、放射線の影響を上回る形で野生動物の繁栄をもたらしている可能性が示唆されている。"
+      "summary_ja": "日本の福島原発事故から約10年が経過した現在、研究者たちが驚くべき発見をした。放射能汚染にもかかわらず、人間が避難した地域では野生動物が活発に生息・繁殖していることが明らかになった。人間の不在が、放射線の影響を上回る形で野生動物の生育環境にプラスの効果をもたらしていると考えられる。"
     },
     {
       "title": "Travel to Japan during Covid-19: What you need to know",
@@ -48,23 +56,23 @@
       "link": "https://www.cnn.com/travel/article/japan-travel-covid-19/index.html",
       "logo": "CNN",
       "title_ja": "新型コロナウイルス感染拡大中の日本旅行：知っておくべきこと",
-      "summary_ja": "新型コロナウイルスのパンデミック中に日本への旅行を計画している方向けの情報をまとめた記事です。日本訪問を希望する場合に必要な知識や、現地で何を予期すべきかについて解説しています。旅行前に必要な準備や注意事項を事前に把握しておくことが重要です。"
+      "summary_ja": "新型コロナウイルスのパンデミック中に日本を訪れる際に必要な情報をまとめた記事です。旅行を計画している方向けに、渡航前に知っておくべき事項や現地での注意点が解説されています。感染拡大が続く中での日本旅行に備えるための重要なガイダンスを提供しています。"
     },
     {
       "title": "Hundreds stranded after deadly 7.4 magnitude quake hits Taiwan",
       "desc": "Rescue teams are trying to reach more than 700 people stranded in eastern Taiwan following the strongest earthquake to hit the island in decades.",
       "link": "https://www.cnn.com/asia/live-news/taiwan-earthquake-hualien-04-04-23-hnk-intl/index.html",
       "logo": "CNN",
-      "title_ja": "台湾でマグニチュード7.4の強震、数百人が孤立",
-      "summary_ja": "台湾東部を数十年ぶりの大地震となるマグニチュード7.4の地震が襲った。この地震により700人以上が孤立状態となっており、救助隊が現地への到達を試みている。死者も確認されており、当局は懸命な救助活動を続けている。"
+      "title_ja": "台湾でM7.4の強震、数百人が孤立",
+      "summary_ja": "台湾東部を数十年ぶりの大規模地震となるマグニチュード7.4の地震が襲った。700人以上が孤立した状態となっており、救助隊が現地への到達を試みている。今回の地震は台湾において近年まれに見る強さの地震とされている。"
     },
     {
       "title": "7.4 magnitude quake hits Taiwan, strongest in 25 years",
       "desc": "A major earthquake has hit the east coast of Taiwan with a magnitude of 7.4, the strongest on the island in 25 years.",
       "link": "https://www.cnn.com/asia/live-news/taiwan-earthquake-hualien-tsunami-warning-hnk-intl/index.html",
       "logo": "CNN",
-      "title_ja": "台湾でマグニチュード7.4の地震、25年ぶりの最大規模",
-      "summary_ja": "台湾東海岸でマグニチュード7.4の大地震が発生した。この地震は台湾において過去25年間で最も強い規模となった。震源は台湾東海岸付近とされており、大規模な揺れが島全体に影響を与えたとみられる。"
+      "title_ja": "マグニチュード7.4の地震が台湾を襲う、25年で最大規模",
+      "summary_ja": "台湾東海岸でマグニチュード7.4の大規模な地震が発生しました。この地震は台湾において過去25年間で最も強い地震となります。震源は台湾の東海岸付近とされています。"
     },
     {
       "title": "Japan Airlines jet burst into flames after collision with quake-relief plane",
@@ -72,7 +80,7 @@
       "link": "https://www.cnn.com/asia/live-news/japan-earthquake-plane-fire-news-01-02-24/index.html",
       "logo": "CNN",
       "title_ja": "日本航空機が地震救援機との衝突後に炎上",
-      "summary_ja": "東京の羽田空港で、日本航空の旅客機が着陸時に地震救援活動に従事していた航空機と衝突し、炎上する事故が発生した。この事故は、日本の西海岸をマグニチュード7.5の大地震が襲った翌日に起きた。地震の救援活動中に発生したこの衝突事故は、被災地支援の取り組みにも影響を与える深刻な事態となっている。"
+      "summary_ja": "東京の羽田空港で、日本航空の旅客機が着陸の際に地震救援活動に従事していた航空機と衝突し、炎上した。この事故は、日本の西海岸をマグニチュード7.5の大地震が襲った翌日に発生した。地震救援のために運航されていた航空機が関与していたことで、被災地支援活動にも影響が及ぶことが懸念される。"
     },
     {
       "title": "January 1, 2024 Japan earthquake",
@@ -80,7 +88,7 @@
       "link": "https://www.cnn.com/asia/live-news/japan-ishikawa-earthquake-01-01-24/index.html",
       "logo": "CNN",
       "title_ja": "2024年1月1日 日本地震",
-      "summary_ja": "2024年1月1日（月）、日本の西部でマグニチュード7.5の強い地震が発生した。この地震により津波警報が発令され、少なくとも4人の死亡が確認された。現地では引き続き最新情報の収集と被害状況の確認が行われている。"
+      "summary_ja": "2024年1月1日（月）、日本西部でマグニチュード7.5の強い地震が発生しました。この地震により津波警報が発令され、少なくとも4人の死亡が確認されています。現地では引き続き最新情報の収集と被害状況の確認が進められています。"
     }
   ]
 }
